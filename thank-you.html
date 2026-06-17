@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Спасибо за заявку — ЦифроБизнес</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/thankyou.css">
+</head>
+<body>
+  <div class="thankyou-page">
+    <header class="thankyou-header">
+      <div class="thankyou-header__container">
+        <a href="index.html" class="thankyou-header__logo" aria-label="ЦифроБизнес — главная">
+          <img src="images/logo.png" alt="ЦифроБизнес">
+        </a>
+      </div>
+    </header>
+
+    <main class="thankyou-main">
+      <div class="thankyou-main__container">
+        <p class="thankyou-main__success">Отлично, вы отправили заявку.</p>
+
+        <div class="thankyou-main__card">
+          <h1 class="thankyou-main__title">Мы уже получили вашу заявку</h1>
+
+          <div class="thankyou-main__description">
+            <p>Специалист свяжется с вами в ближайшее время, чтобы обсудить задачу и подсказать, с чего начать автоматизацию.</p>
+            <p>Если вопрос срочный — напишите нам в Telegram.</p>
+          </div>
+
+          <div class="thankyou-main__actions">
+            <a
+              href="https://t.me/Natellakar"
+              class="thankyou-main__btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Написать в Telegram @Natellakar"
+            >
+              Написать в Telegram
+            </a>
+            <a href="index.html" class="thankyou-main__btn thankyou-main__btn--secondary">
+              Вернуться на главную
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (() => {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const isRealLead = params.get("lead") === "1";
+        if (!isRealLead) return;
+        if (sessionStorage.getItem("ym_leads_sent") === "1") return;
+        if (typeof window.ym === "function") {
+          window.ym(108200710, "reachGoal", "leads");
+          sessionStorage.setItem("ym_leads_sent", "1");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+.thankyou-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f8ff;
+}
+
+.thankyou-page .thankyou-header {
+  background: linear-gradient(115deg, #05c8f4 0%, #10b9e8 38%, #249bd9 70%, #3e82ce 100%);
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  padding: 24px 20px;
+}
+
+.thankyou-page .thankyou-header__container {
+  max-width: 1209px;
+  margin: 0 auto;
+}
+
+.thankyou-page .thankyou-header__logo {
+  display: inline-flex;
+  align-items: center;
+}
+
+.thankyou-page .thankyou-header__logo img {
+  height: 48px;
+  width: auto;
+}
+
+.thankyou-page .thankyou-main {
+  flex: 1;
+  padding: 40px 20px 60px;
+}
+
+.thankyou-page .thankyou-main__container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.thankyou-page .thankyou-main__success {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0 auto 28px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: rgba(2, 180, 215, 0.12);
+  border: 1px solid rgba(2, 180, 215, 0.28);
+  color: var(--1);
+  font-family: var(--font-family);
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.thankyou-page .thankyou-main__card {
+  background: #fff;
+  border-radius: 24px;
+  padding: clamp(28px, 4vw, 48px);
+  box-shadow: 0 4px 24px rgba(0, 12, 41, 0.06);
+}
+
+.thankyou-page .thankyou-main__title {
+  margin: 0 0 20px;
+  font-family: var(--second-family);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--1);
+}
+
+.thankyou-page .thankyou-main__description {
+  margin: 0 0 28px;
+  font-family: var(--font-family);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--1);
+}
+
+.thankyou-page .thankyou-main__description p {
+  margin: 0 0 12px;
+}
+
+.thankyou-page .thankyou-main__description p:last-child {
+  margin-bottom: 0;
+}
+
+.thankyou-page .thankyou-main__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.thankyou-page .thankyou-main__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-family: var(--font-family);
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(115deg, #05c8f4 0%, #10b9e8 38%, #249bd9 70%, #3e82ce 100%);
+  transition: opacity 0.3s ease, transform 0.1s ease;
+}
+
+.thankyou-page .thankyou-main__btn:hover {
+  opacity: 0.92;
+}
+
+.thankyou-page .thankyou-main__btn:active {
+  transform: scale(0.98);
+}
+
+.thankyou-page .thankyou-main__btn--secondary {
+  color: var(--1);
+  background: #f5f8ff;
+  border: 1px solid rgba(44, 44, 49, 0.12);
+}
+
+@media (max-width: 600px) {
+  .thankyou-page .thankyou-header {
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+  }
+
+  .thankyou-page .thankyou-main__card {
+    border-radius: 16px;
+    padding: 24px 18px;
+  }
+
+  .thankyou-page .thankyou-main__actions {
+    flex-direction: column;
+  }
+
+  .thankyou-page .thankyou-main__btn {
+    width: 100%;
+  }
+}
